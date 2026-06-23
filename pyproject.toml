@@ -1,5 +1,5 @@
 [project]
-name = "mewcode"
+name = "coding-agent"
 version = "0.2.0"
 description = "A terminal AI coding assistant"
 requires-python = ">=3.11"
@@ -14,10 +14,10 @@ dependencies = [
 ]
 
 [project.scripts]
-mewcode = "mewcode.__main__:main"
+"coding-agent" = "coding_agent.__main__:main"
 
 [tool.hatch.build.targets.wheel]
-packages = ["mewcode"]
+packages = ["coding_agent"]
 
 [build-system]
 requires = ["hatchling"]

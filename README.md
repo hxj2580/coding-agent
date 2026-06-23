@@ -1,10 +1,10 @@
 # Coding Agent
 
-一个基于 Python 和 Textual 构建的终端 AI 编码助手。项目包名为 `mewcode`，提供交互式 TUI、命令系统、工具调用、MCP 接入、权限控制、记忆、子 Agent、团队协作和 Git worktree 辅助能力。
+一个基于 Python 和 Textual 构建的终端 AI 编码助手。项目包名为 `coding_agent`，提供交互式 TUI、命令系统、工具调用、MCP 接入、权限控制、记忆、子 Agent、团队协作和 Git worktree 辅助能力。
 
 ## 运行展示
 
-![MewCode running demo](docs/images/mewcode-demo.svg)
+![Coding Agent running demo](docs/images/coding-agent-demo.svg)
 
 ## 功能亮点
 
@@ -37,9 +37,9 @@ python -m pip install -e .
 
 项目启动时会读取以下配置文件，并按顺序合并：
 
-- `~/.mewcode/config.yaml`
-- `.mewcode/config.yaml`
-- `.mewcode/config.local.yaml`
+- `~/.coding-agent/config.yaml`
+- `.coding-agent/config.yaml`
+- `.coding-agent/config.local.yaml`
 
 最小配置示例：
 
@@ -65,19 +65,19 @@ $env:OPENAI_API_KEY = "你的 API Key"
 交互式启动：
 
 ```powershell
-uv run mewcode
+uv run coding-agent
 ```
 
 非交互式执行一个提示词：
 
 ```powershell
-uv run mewcode -p "总结这个项目的结构"
+uv run coding-agent -p "总结这个项目的结构"
 ```
 
 指定权限模式：
 
 ```powershell
-uv run mewcode --mode plan
+uv run coding-agent --mode plan
 ```
 
 ## 常用命令
@@ -100,7 +100,7 @@ uv run pytest
 ## 项目结构
 
 ```text
-mewcode/
+coding_agent/
   agents/        子 Agent 定义、加载与调度
   commands/      交互式命令解析与处理
   context/       上下文管理
